@@ -13,7 +13,7 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=flat-square&logo=mongodb)](https://mongodb.com)
 [![Vercel](https://img.shields.io/badge/Frontend-Vercel-000000?style=flat-square&logo=vercel)](https://vercel.com)
 
-**Live:** _add your deployed frontend URL here once deployed, e.g. https://spendwise.vercel.app_
+**Live:** https://expensify-xi.vercel.app/, e.g. https://spendwise.vercel.app_
 
 </div>
 
